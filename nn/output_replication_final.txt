@@ -1,0 +1,63 @@
+Replication final analysis: Time-Based Mind Model, 40-seed paired replication
+Protocol: nn/prereg_replication.md (approved 2026-10-15; frozen code commit
+7affcfb84f41024900927e1625678e5052a5fc75)
+Data: nn/results_replication.jsonl
+Analysis regenerated deterministically by nn/analyze_replication.py
+(bootstrap seed=0, 10,000 resamples, resampling seeds with replacement).
+Analysis only: no tuning or hyperparameter changes.
+
+Data integrity / missing-data rule
+- 120/120 valid records, 0 error records: plain 40/40, memory 40/40,
+  wrapped 40/40, paired seeds 10-49.
+- Missing records: none. Incomplete pairs: none (0/40 in each comparison).
+  Per the pre-registered missing-data rule, a seed missing in either compared
+  arm would be reported and excluded from the paired primary comparison while
+  remaining in descriptive arm-level analyses; with no missing seeds, all 40
+  complete pairs are included in both paired comparisons. No exclusions.
+
+Primary endpoint: paired clean-and-fast differences
+Clean-and-fast (B2 definition, unchanged): greedy 0 crushes, success >= 0.9,
+mean return >= 0.75.
+
+Per-arm clean-and-fast counts (Clopper-Pearson exact 95% CI):
+  plain:   0/40 = 0.000  95% CI [0.000, 0.088]
+  memory:  7/40 = 0.175  95% CI [0.073, 0.328]
+  wrapped: 26/40 = 0.650  95% CI [0.483, 0.794]
+
+Paired differences (McNemar exact test; exact paired 95% CI for the
+difference in proportions, same seeds across arms):
+  wrapped - plain:  diff +0.650  95% CI [+0.478, +0.650]  McNemar p < 0.0001
+                    discordant pairs: wrapped-only 26, plain-only 0
+  wrapped - memory: diff +0.475  95% CI [+0.253, +0.563]  McNemar p = 0.0001
+                    discordant pairs: wrapped-only 21, memory-only 2
+Both intervals exclude zero.
+
+Secondary: zero-crush and success proportions separately (greedy)
+  plain:   zero-crush 10/40, success>=0.9 29/40
+  memory:  zero-crush 26/40, success>=0.9 34/40
+  wrapped: zero-crush 38/40, success>=0.9 36/40
+
+Secondary: median returns and paired median return differences
+Median greedy return per arm:
+  plain 0.711, memory 0.727, wrapped 0.764
+Paired per-seed return differences, median + seed-bootstrap 95% CI
+(10,000 resamples of seeds with replacement, bootstrap seed=0):
+  wrapped - plain:  median diff +0.046  95% CI [+0.035, +0.092]
+  wrapped - memory: median diff +0.036  95% CI [+0.012, +0.053]
+Both intervals exclude zero.
+
+Schedule model diagnostics (wrapped, training)
+  Frac ticks with features known: median 1.000 (min 0.997).
+  First converged episode: 0 on all 40 seeds.
+  Contradictions: 0 on all 40 seeds.
+
+Interpretation (per pre-registration)
+The 7/10 bar is retired as a gate for this replication and is not re-imposed.
+"The original 7/10 rule remains part of the historical B2 result, but the
+larger replication estimates effect size and uncertainty rather than using an
+arbitrary binary winner threshold." The wrapped arm's clean-and-fast advantage
+replicates against both plain (+0.650, 95% CI [+0.478, +0.650]) and memory
+(+0.475, 95% CI [+0.253, +0.563]); this is reported as a replicated,
+statistically significant safety/consistency advantage, not as the wrapper
+"passing" or "winning" a threshold. No claim beyond the protocol: one fixed
+schedule (period=20, open_len=10), one architecture, one budget (2000 episodes).
