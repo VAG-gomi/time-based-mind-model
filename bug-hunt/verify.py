@@ -23,7 +23,9 @@ REQUIRED = {
     "STATUS.md": ["UNJUDGED", "UNKNOWN"],
 }
 # Optional docs: checked for banned claims only when present.
-OPTIONAL = ["docs/EVOLUTION-CARD-E1.md", "docs/EVOLUTION-LEDGER.md",
+OPTIONAL = ["docs/EVOLUTION-CARD-E1.md", "docs/EVOLUTION-CARD-E2.md",
+            "docs/EVOLUTION-LEDGER.md", "evolution_e2/run_e2.py",
+            "evolution_e2/analyze_e2.py", "proofs/evolution-e2/analysis.txt",
             "docs/WEAK-SECTIONS-STRENGTHENED.md", "paper/SCIENTIFIC-DOCUMENT.md",
             "paper/REPRODUCE.md", "proofs/BIBLE-v0.md",
             "bug-hunt/REPORT-2026-12-29.md", "bot/__init__.py", "bot/run.py"]
