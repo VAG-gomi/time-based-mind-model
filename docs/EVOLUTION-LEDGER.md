@@ -23,7 +23,7 @@ Finder funnel: claimed 15 → deduped 11 → reproduced 9 →
 REAL fixed: arbitrary-path clone crash (new bot/ shell), gate
 near-blind (expanded docs/phrases/case), TEMPLATE inflation
 (labelled burned numbers, supported organ, not a proven one), REPRODUCE
-stranger bounds. EDGE fixed: tests+CI+requirements added.
+stranger bounds. EDGE fixed: tests+requirements added; CI workflow built locally but GitHub App cannot push .github/workflows (403, no Workflows permission) — parked owner step.
 Bound kept (frozen, documented not edited): analyzer exit-0 on
 FAIL, runner resumes into frozen record, analyze_fresh traceback,
 hardcoded paths inside hash-pinned files.
