@@ -6,12 +6,15 @@ only the wrapper differs. Question: does explicit time structure
 help, or is remembering enough?
 
 **Status: FROZEN prototype, 2026-12-29 (owner ruling).** The
-newest rewritten files are published here; removal of the 266 old
-workbench files from HEAD is still pending, so they remain visible
-in this tree for now (full old history also stays in git history:
-replication commit `0cf58a2`, freeze tag `freeze-2026-10-24`).
-The paper PDF is not yet uploaded; the Markdown paper is the
-published copy. Paper status DRAFT, owner eye UNJUDGED.
+newest rewritten files are published here. Of the 266 old
+workbench files, 249 audited safe-delete files are removed from
+HEAD; 17 uncertain files are kept at HEAD by owner ruling (the
+6-file replication evidence chain, the 10 `nn/test_*.py`
+substrate tests, and `run_repro.sh`). Full old history stays in
+git history, unrewritten: replication commit `0cf58a2`, freeze
+tag `freeze-2026-10-24`. The paper PDF is not yet uploaded; the
+Markdown paper is the published copy. Paper status DRAFT,
+owner eye UNJUDGED.
 No AGI / predictor / generalization claim is made.
 
 ## Results (labelled, from scored records only)

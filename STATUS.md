@@ -8,11 +8,15 @@ rewritten: replication commit `0cf58a2`, tag `freeze-2026-10-24`.
 
 ## Publish state (this HEAD)
 
-Newest rewritten UTF-8 files are published. Still pending, not
-done: removal of the 266 old workbench files from HEAD (they
-remain visible in this tree) and upload of
-`paper/SCIENTIFIC-DOCUMENT.pdf` (Markdown paper is published).
-This HEAD is therefore not yet the exact 56-file frozen tree.
+Newest rewritten UTF-8 files are published. Of the 266 old
+workbench files, 249 audited safe-delete files are removed from
+HEAD; 17 uncertain files are kept at HEAD by owner ruling (the
+6-file replication evidence chain, the 10 `nn/test_*.py`
+substrate tests, and `run_repro.sh`), so this HEAD tree has 72
+files, not the exact 56-file frozen tree. Still pending, not
+done: upload of `paper/SCIENTIFIC-DOCUMENT.pdf` (Markdown paper
+is published). History and tag `freeze-2026-10-24` are
+unrewritten.
 
 ## Frozen state (OBSERVED)
 
