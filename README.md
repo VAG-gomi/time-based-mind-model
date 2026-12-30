@@ -1,21 +1,30 @@
-# Time-Based Mind Model — frozen prototype
+# Time-Based Mind Model — a complete bot experiment
 
-Plain meaning: a small agent in a timed-door world. Three arms —
+Plain meaning: this is a **bot** — a narrow simulated bot
+prototype, complete inside its proven bounds. A small bot
+(simulated agent) in a timed-door world. Three arms —
 plain, memory, wrapped (schedule-aware wrapper) — same substrate,
 only the wrapper differs. Question: does explicit time structure
 help, or is remembering enough?
 
-**Status: FROZEN prototype, 2026-12-29 (owner ruling).** The
-newest rewritten files are published here. Of the 266 old
+**Status: COMPLETE BOT experiment — frozen 2026-12-29;
+named a bot by owner ruling 2026-12-30.** Complete means the
+whole experiment is finished inside the bounds proven below;
+it is not an autonomous humanoid, not general AI / AGI, and
+not a language model.
+
+The newest rewritten files are published here. Of the 266 old
 workbench files, 249 audited safe-delete files are removed from
 HEAD; 17 uncertain files are kept at HEAD by owner ruling (the
 6-file replication evidence chain, the 10 `nn/test_*.py`
 substrate tests, and `run_repro.sh`). Full old history stays in
 git history, unrewritten: replication commit `0cf58a2`, freeze
-tag `freeze-2026-10-24`. The paper PDF is not yet uploaded; the
-Markdown paper is the published copy. Paper status DRAFT,
-owner eye UNJUDGED.
-No AGI / predictor / generalization claim is made.
+tag `freeze-2026-10-24`. The paper PDF upload and the licence
+choice are parked for later; neither blocks calling this bot
+experiment complete. The Markdown paper is the published copy.
+Paper status DRAFT, owner eye UNJUDGED.
+No autonomous-humanoid / general-AI / AGI / language-model /
+predictor / generalization claim is made.
 
 ## Results (labelled, from scored records only)
 
@@ -33,7 +42,7 @@ No AGI / predictor / generalization claim is made.
   its own card.
 
 Full paper: [paper/SCIENTIFIC-DOCUMENT.md](paper/SCIENTIFIC-DOCUMENT.md)
-(PDF pending upload). Build rules from proofs only:
+(PDF parked for later). Build rules from proofs only:
 [proofs/BIBLE-v0.md](proofs/BIBLE-v0.md). Freeze state:
 [STATUS.md](STATUS.md).
 
@@ -75,7 +84,8 @@ attack before scoring, and fresh material.
 
 ## Licence
 
-**No licence file.** Neither the old repo nor this frozen tree
-carries a LICENSE; no licence has been chosen by the owner yet.
+**No licence file — parked for later.** Neither the old repo
+nor this frozen tree carries a LICENSE; no licence has been
+chosen by the owner yet.
 Until one is added, default copyright applies — read and
 reproduce for verification, no reuse grant is stated.

@@ -1,6 +1,13 @@
-# STATUS — FROZEN 2026-12-29
+# STATUS — COMPLETE BOT experiment, frozen 2026-12-29
 
-Owner ruling: freeze the time-mind prototype as is; publish at its
+Owner ruling 2026-12-30: call it a **bot**; the whole
+experiment is a complete bot — a narrow simulated bot
+prototype, complete inside its proven bounds. It is not an
+autonomous humanoid, not general AI / AGI, and not a language
+model.
+
+Earlier owner ruling: freeze the time-mind prototype as is;
+publish at its
 own repository (`VAG-gomi/time-based-mind-model`) by changing old
 files with the upgraded rewritten ones. This file replaces the
 stale 2026-10-25 STATUS at HEAD. Old workbench history is not
@@ -13,9 +20,10 @@ workbench files, 249 audited safe-delete files are removed from
 HEAD; 17 uncertain files are kept at HEAD by owner ruling (the
 6-file replication evidence chain, the 10 `nn/test_*.py`
 substrate tests, and `run_repro.sh`), so this HEAD tree has 72
-files, not the exact 56-file frozen tree. Still pending, not
-done: upload of `paper/SCIENTIFIC-DOCUMENT.pdf` (Markdown paper
-is published). History and tag `freeze-2026-10-24` are
+files, not the exact 56-file frozen tree. Parked for later,
+not blocking completeness: upload of
+`paper/SCIENTIFIC-DOCUMENT.pdf` (Markdown paper is published)
+and the licence choice. History and tag `freeze-2026-10-24` are
 unrewritten.
 
 ## Frozen state (OBSERVED)
@@ -40,16 +48,18 @@ unrewritten.
 
 ## Not claimed / UNKNOWN
 
-AGI, latent-predictor value, symbol-layer value, generalization,
+Autonomous humanoid, general AI / AGI, language model,
+latent-predictor value, symbol-layer value, generalization,
 template carrying a second AI kind, production use. Each needs
 its own card, fresh material, and owner ruling.
 
 ## Licence
 
-No LICENSE file in old repo or frozen tree; licence NOT chosen.
-Owner ruling needed before any reuse grant is stated.
+No LICENSE file in old repo or frozen tree; licence NOT chosen
+— parked for later. Owner ruling needed before any reuse
+grant is stated.
 
 ## Next (owner ruling only)
 
-Second AI kind under its own card, or licence choice, or capped
-eye demo. Nothing here authorizes new scoring on spent seeds.
+PDF upload or licence choice (parked), second AI kind under
+its own card, or capped eye demo. Nothing here authorizes new scoring on spent seeds.
