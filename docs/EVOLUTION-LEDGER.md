@@ -53,3 +53,50 @@ vs wrapper+schedule-predictor (memory+predictor if cheap). Bar:
 predictor organ earns name only on fresh paired advantage with
 sign-flip control; else bound stays UNKNOWN. Stop: money/new
 scope/irreversible/owner-eye/licence/second-AI-kind ruling.
+
+## Cycle E2 — PAUSED by owner ruling 2026-12-30 (findings implemented, scoring paused)
+
+Typed conversion record: claim_scope="schedule predictor organ, this
+bot/world/schedule only"; review_status="finder+refuter+business
+complete, fixes implemented+verified, verdict NOT reached";
+verdict="PAUSED, no PASS/FAIL, predictor value UNKNOWN";
+reversibility="wording correctable by later ledger entry; derived
+seeds burned irreversible; partial records permanent, not meaningful
+as proof".
+
+Exact findings (no invented findings): Finder funnel ~24 claimed ->
+20 deduped -> 11 REAL + 5 EDGE + 4 THEORETICAL. REAL: analyzer
+trusted seed list (PASS from 2 records reproduced); constitution in
+unhashed plastic code; planted/impossible records passed B1;
+analyzer crashed on malformed records; canonical rewrite could
+destroy checkpoint + truncated line bricked resume; resume trusted
+any record; structural check holes (known=0 leak, other slots
+uncompared); gate not enforced for E2 / E2 card unscanned; frozen
+coverage narrower than card; provenance chain breaks; B3 control
+did not isolate B3. EDGE: runner exit != B1; no lock; worker-loss
+re-score risk; retrieval drift/permanent!=meaningful; training
+conversion untyped. THEORETICAL: burned-check length, RNG-role
+overlap seed+1000, freeze timing procedural, arm-string/cap/host
+drift. Refuter: separation real, near-trivial discovery, bundle
+treatment, sham bound, power 0.976 point / ~0.30 CI-low, B1/B4 WARN,
+B5 unverifiable as written. Business: novelty 3, usefulness 5,
+proof 6, production 1 (/10), worth one capped cycle.
+
+Proven fixes implemented ledger-style (wrong sections only, frozen
+proof untouched): 50-file constitution freeze bundle
+proofs/evolution-e2/FREEZE.json pushed GitHub main 6addf63 BEFORE
+seeds derived (card sha256 55e2b7d0...); analyzer re-derives seeds,
+validates seed list/types/ranges/n/full hyperparams/provenance,
+crash-proof, controls incl. 11/3 B2-pass/B3-fail; resume validates,
+duplicates abort, truncated tail discarded, fsync+lock, append
+trace preserved; structural arms-equal outside slots 101-103; gate
+covers E2 + runs in runner; records typed with card/code hash,
+schema, versions. Verified: tests pass, controls PASS, structural
+PASS, gate PASS, constitution 50 files verified.
+
+Paused remainder: scoring stopped by owner at 12/48 records
+(6 paired seeds complete in proofs/evolution-e2/results.jsonl,
+sha256 bff38caf...; seeds.json sha256 f19e69cd...). No verdict, no
+name earned, predictor UNKNOWN, eye UNJUDGED. Resume only on owner
+word, same freeze bundle, missing pairs only, never re-score the
+12, bars unmoved. Evolution argument paused with it.
