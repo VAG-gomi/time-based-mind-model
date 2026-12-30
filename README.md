@@ -131,7 +131,7 @@ Bot rests; no new evolution; eye UNJUDGED; licence + PDF parked.
 
 Plain meaning: the bot now stores meaning as a checkable packet —
 who did what to whom, polarity, certainty, time, provenance —
-retrieves it, and reconstructs the same meaning from the relations
+retrieves it, and reconstructs the same relation tuple (not every nuance) from the relations
 alone. Outside its declared sentence envelope it abstains UNKNOWN
 instead of guessing. Card:
 [docs/EVOLUTION-CARD-E3.md](docs/EVOLUTION-CARD-E3.md); analysis:
@@ -180,3 +180,37 @@ M2 30/30 fresh disjoint. Earned name exact if judge passes:
 
 E9 judge PASS M1-M5: earned name **meaning-packet bot, declared
 E9 envelope only**. Delivery push publishes; it does not widen name.
+
+E10 bug+logic hunt [docs/EVOLUTION-CARD-E10-HUNT.md](docs/EVOLUTION-CARD-E10-HUNT.md):
+Council finder funnel 16 claimed -> 14 deduped -> 3 REAL + 8 EDGE +
+3 THEORETICAL parked; controls seeded-bad 5/5, known-good 5/5.
+REAL fixed/bound: packet hash is unkeyed consistency only, NOT
+authenticity (forged+rehashed schema-valid packet indistinguishable
+— permanent bound); gate now covers E4-E10 surfaces, meta-quote
+bypass closed; CLI deep-nesting abstains. Fresh disjoint material
+M1 60/60 M2 30/30, burned. Earned name exact if judge passes:
+**meaning-packet bot, declared E10 envelope only**. Predictor
+UNKNOWN, generalization outside envelope unproven, production/
+security not established, eye UNJUDGED.
+
+E10 judge FAIL kept (2 surviving EDGE: query missing-key crash,
+meta-quote variant). E11 narrow fix cycle
+[docs/EVOLUTION-CARD-E11.md](docs/EVOLUTION-CARD-E11.md): fresh
+disjoint M1 60/60 M2 30/30, tests 38, controls artifact in
+proofs/evolution-e11/. Earned name exact if judge passes:
+**meaning-packet bot, declared E11 envelope only**. Bounds as E10.
+
+E11 judge FAIL kept (meta-quote plural exemption unbounded). E12
+narrow fix [docs/EVOLUTION-CARD-E12.md](docs/EVOLUTION-CARD-E12.md):
+contiguous quoted list only; fresh disjoint M1 60/60 M2 30/30,
+tests 39. Earned name exact if judge passes: **meaning-packet bot,
+declared E12 envelope only**. Bounds as E10, eye UNJUDGED.
+
+E12 judge FAIL kept (meta-quote prefix/suffix context). E13 narrow
+fix [docs/EVOLUTION-CARD-E13.md](docs/EVOLUTION-CARD-E13.md):
+whole-line anchored exemption; fresh disjoint M1 60/60 M2 30/30,
+tests 40. Earned name exact if judge passes: **meaning-packet bot,
+declared E13 envelope only**. Bounds as E10, eye UNJUDGED.
+
+E13 judge PASS M1-M5: earned name **meaning-packet bot, declared
+E13 envelope only**. Delivery push publishes; it does not widen name.

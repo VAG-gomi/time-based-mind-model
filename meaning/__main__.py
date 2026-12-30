@@ -26,8 +26,9 @@ def main(argv=None):
             return dict(pairs)
         pkt = json.loads(argv[1], object_pairs_hook=_no_dup)
         print(reconstruct(pkt))
-        return 0
-    except (ValueError, json.JSONDecodeError) as e:
+        print(BOUND_LABEL, file=sys.stderr)
+        return 0 if pkt.get("status") == "represented" else 3
+    except (ValueError, json.JSONDecodeError, RecursionError) as e:
         print(str(e), file=sys.stderr)
         return 2
 

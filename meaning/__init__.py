@@ -13,6 +13,7 @@ Bounds: narrow declared envelope, deterministic rules. Not a
 language model, not general understanding. Name earned only by
 card bars M1-M6 on fresh material; else UNKNOWN. Eye UNJUDGED.
 """
-__version__ = "0.1.0-e3"
-BOUND_LABEL = ("meaning packet, declared envelope only; outside it UNKNOWN/abstain; "
-               "not a language model, not general understanding")
+__version__ = "0.2.3-e13"
+BOUND_LABEL = ("meaning packet, declared E13 envelope only; outside it UNKNOWN/abstain; "
+               "packet hash = consistency, not authenticity; not a language model, "
+               "not general understanding")

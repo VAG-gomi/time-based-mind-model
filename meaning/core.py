@@ -7,6 +7,7 @@ relation-verb object [time], subject/object = 1-3 word names
 (letters, spaces, hyphen). Anything else -> UNKNOWN/abstain with
 the unrepresentable part named in unknown[], zero invented relations.
 """
+import fcntl
 import hashlib
 import json
 import os
@@ -65,8 +66,11 @@ def encode(text, constitution=None):
     text = text.encode("utf-8", "replace").decode("utf-8")
     norm = " ".join(text.strip().rstrip(".").split())
     if len(norm) > 4096:
-        return _abstain(norm[:4096], constitution,
-                        "outside declared envelope")
+        pkt = _abstain(norm, constitution, "outside declared envelope")
+        pkt["unknown"] = [{"code": "OUT_OF_ENVELOPE", "span": [0, 4096]}]
+        pkt["packet_hash"] = sha256_text(_canon(
+            {k: v for k, v in pkt.items() if k != "packet_hash"}))
+        return pkt
     parts = re.split(r"(\s+and\s+|;\s*)", norm)
     clauses, seps = parts[0::2], parts[1::2]
     if len(clauses) > 20:
@@ -158,8 +162,11 @@ def validate_packet(pkt, constitution=None):
         return "represented packet shape refused (UNKNOWN, abstaining)"
     if pkt.get("status") == "UNKNOWN" and not pkt.get("unknown"):
         return "UNKNOWN packet without unknown[] refused (UNKNOWN, abstaining)"
-    if len(pkt.get("relations", [])) > 20:
-        return "relation count cap (UNKNOWN, abstaining)"
+    if len(pkt["relations"]) > 20 or len(pkt["unknown"]) > 20 or \
+            len(pkt["entities"]) > 40:
+        return "count cap (UNKNOWN, abstaining)"
+    if any(isinstance(v, str) and len(v) > 4096 for v in pkt.values()):
+        return "string cap (UNKNOWN, abstaining)"
     if pkt.get("status") == "UNKNOWN" and pkt.get("reason") not in (
             "outside declared envelope", "empty or non-text input"):
         return "reason not whitelisted (UNKNOWN, abstaining)"
@@ -261,6 +268,9 @@ def validate_packet(pkt, constitution=None):
                     {r["object"] for r in pkt.get("relations", [])})
     if pkt.get("entities") != expect:
         return "entities mismatch relations (UNKNOWN, abstaining)"
+    spans = sorted(r["provenance"]["span"] for r in pkt["relations"])
+    if any(spans[i][1] > spans[i + 1][0] for i in range(len(spans) - 1)):
+        return "provenance spans must not overlap (UNKNOWN, abstaining)"
     return None
 
 
@@ -310,23 +320,36 @@ class PacketStore:
             try:
                 return [json.loads(line, object_pairs_hook=_no_dup)
                         for line in f if line.strip()]
-            except (json.JSONDecodeError, ValueError, UnicodeDecodeError):
+            except (json.JSONDecodeError, ValueError, UnicodeDecodeError,
+                    RecursionError):
                 raise ValueError("store malformed: drift = abstain (UNKNOWN)") from None
 
     def append(self, pkt):
         problem = validate_packet(pkt, self.constitution)
         if problem:
             raise ValueError(problem)
-        self.load_all()  # never extend a broken chain; abstain instead
-        rows = self._rows()
-        prev = rows[-1]["row_hash"] if rows else "genesis"
-        row = {"prev": prev, "packet": pkt}
-        row["row_hash"] = sha256_text(_canon(row))
-        with open(self.path, "a", encoding="utf-8") as f:
-            f.write(_canon(row) + "\n")
-            f.flush()
-            os.fsync(f.fileno())
-        return row["row_hash"]
+        try:
+            with open(self.path, "a+", encoding="utf-8") as f:
+                fcntl.flock(f, fcntl.LOCK_EX)
+                self.load_all()  # never extend a broken chain
+                rows = self._rows()
+                prev = rows[-1]["row_hash"] if rows else "genesis"
+                row = {"prev": prev, "packet": pkt}
+                row["row_hash"] = sha256_text(_canon(row))
+                f.seek(0, os.SEEK_END)
+                if f.tell() > 0:
+                    f.seek(f.tell() - 1)
+                    if f.read(1) != "\n":
+                        f.seek(0, os.SEEK_END)
+                        f.write("\n")
+                f.seek(0, os.SEEK_END)
+                f.write(_canon(row) + "\n")
+                f.flush()
+                os.fsync(f.fileno())
+                return row["row_hash"]
+        except OSError as e:
+            raise ValueError(
+                f"store unavailable: {e.strerror or e} (UNKNOWN, abstaining)") from None
 
     def load_all(self):
         rows, prev = self._rows(), "genesis"
@@ -334,7 +357,11 @@ class PacketStore:
             if not isinstance(row, dict) or set(row) != {"prev", "packet", "row_hash"}:
                 raise ValueError("store row schema refused: drift = abstain (UNKNOWN)")
             body = {"prev": row["prev"], "packet": row["packet"]}
-            if row["prev"] != prev or row["row_hash"] != sha256_text(_canon(body)):
+            try:
+                expect_hash = sha256_text(_canon(body))
+            except (UnicodeEncodeError, RecursionError):
+                raise ValueError("store row unencodable: drift = abstain (UNKNOWN)") from None
+            if row["prev"] != prev or row["row_hash"] != expect_hash:
                 raise ValueError("store chain broken: drift = abstain (UNKNOWN)")
             problem = validate_packet(row["packet"], self.constitution)
             if problem:
@@ -347,9 +374,10 @@ def check_not_burned(material_hashes, burned_path):
     """Training/scoring safeguard: burned material refused forever."""
     burned = set()
     if os.path.exists(burned_path):
-        with open(burned_path, encoding="utf-8") as f:
-            burned = {line.strip() for line in f if line.strip()}
-    clash = burned & set(material_hashes)
+        with open(burned_path, encoding="utf-8-sig") as f:
+            burned = {line.strip().lstrip("\ufeff").lower()
+                      for line in f if line.strip()}
+    clash = burned & {h.lower() for h in material_hashes}
     if clash:
         raise ValueError(
             f"burned material reuse refused ({len(clash)} hash(es)): "
@@ -358,9 +386,15 @@ def check_not_burned(material_hashes, burned_path):
 
 
 def burn(material_hashes, burned_path):
+    sep = ""
+    if os.path.exists(burned_path) and os.path.getsize(burned_path) > 0:
+        with open(burned_path, "rb") as f:
+            f.seek(-1, os.SEEK_END)
+            sep = "" if f.read(1) == b"\n" else "\n"
     with open(burned_path, "a", encoding="utf-8") as f:
+        f.write(sep)
         for h in sorted(material_hashes):
-            f.write(h + "\n")
+            f.write(h.lower() + "\n")
         f.flush()
         os.fsync(f.fileno())
 
@@ -373,12 +407,21 @@ def normalize_material(text):
 
 def query(packets, entity=None, predicate=None):
     """Retrieve packets by entity/relation (E3 retrieval bar)."""
+    if entity == "" or predicate == "":
+        return []  # empty filter matches nothing, never match-all
     out = []
     for pkt in packets:
-        for r in pkt.get("relations", []):
-            if entity and entity not in (r["subject"], r["object"]):
+        if not isinstance(pkt, dict) or \
+                not isinstance(pkt.get("relations"), list):
+            continue  # malformed packet: abstain, never crash/invent
+        for r in pkt["relations"]:
+            if not isinstance(r, dict) or not all(
+                    isinstance(r.get(k), str)
+                    for k in ("subject", "object", "predicate")):
+                continue  # malformed relation: abstain
+            if entity and entity not in (r.get("subject"), r.get("object")):
                 continue
-            if predicate and r["predicate"] != predicate:
+            if predicate and r.get("predicate") != predicate:
                 continue
             out.append(pkt)
             break

@@ -231,3 +231,105 @@ class TestMeaningControls(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestE10HuntRegressions(unittest.TestCase):
+    def test_gate_covers_e9_and_metaquote(self):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location(
+            "verify", ROOT / "bug-hunt" / "verify.py")
+        v = importlib.util.module_from_spec(spec); spec.loader.exec_module(v)
+        self.assertIn("docs/EVOLUTION-CARD-E9.md", v.OPTIONAL)
+        self.assertTrue(v.banned_hits('banned "x" proven AGI'))
+        self.assertFalse(v.banned_hits('banned example: "proven AGI"'))
+        self.assertTrue(v.banned_hits("general intelligence is proven"))
+
+    def test_query_fail_closed(self):
+        from meaning.core import query
+        self.assertEqual(query([["x"], None, {"relations": "a"}],
+                               entity="muse"), [])
+        good = encode("muse gives shariya")
+        self.assertEqual(query([good], entity=""), [])
+        self.assertEqual(query([good], entity="muse"), [good])
+
+    def test_burned_bom_upper_and_no_newline(self):
+        from meaning.core import burn, check_not_burned
+        with tempfile.TemporaryDirectory() as d:
+            bp = os.path.join(d, "b.txt")
+            open(bp, "w", encoding="utf-8").write("\ufeffABC")
+            with self.assertRaises(ValueError):
+                check_not_burned(["abc"], bp)
+            burn(["def"], bp)
+            with self.assertRaises(ValueError):
+                check_not_burned(["def"], bp)
+
+    def test_store_no_trailing_newline(self):
+        with tempfile.TemporaryDirectory() as d:
+            path = os.path.join(d, "s.jsonl")
+            s = PacketStore(path)
+            s.append(encode("muse gives shariya"))
+            data = open(path).read().rstrip("\n")
+            open(path, "w").write(data)
+            s.append(encode("shariya helps muse"))
+            self.assertEqual(len(s.load_all()), 2)
+
+    def test_long_input_hash_identifies_source(self):
+        a = encode("x " * 3000 + "muse gives shariya")
+        b = encode("x " * 3000 + "mallory owns vault")
+        self.assertNotEqual(a["source"]["sha256"], b["source"]["sha256"])
+        self.assertIsNone(validate_packet(a))
+
+    def test_authenticity_bound_in_constitution(self):
+        c = load_constitution()
+        self.assertTrue(any("NOT authenticity" in r for r in c["rules"]))
+
+class TestE11JudgeRegressions(unittest.TestCase):
+    def test_query_missing_keys(self):
+        from meaning.core import query
+        self.assertEqual(query([{"relations": [{"subject": "muse"}]}],
+                               entity="muse"), [])
+        self.assertEqual(query([{"relations": [
+            {"subject": "muse", "object": "x"}]}], predicate="gives"), [])
+
+    def test_metaquote_label_must_govern_quote(self):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location(
+            "verify", ROOT / "bug-hunt" / "verify.py")
+        v = importlib.util.module_from_spec(spec); spec.loader.exec_module(v)
+        self.assertTrue(v.banned_hits('banned "x" "proven AGI"'))
+        self.assertTrue(v.banned_hits(
+            'The banned list is long; we claim "proven AGI"'))
+        self.assertFalse(v.banned_hits('banned example: "proven AGI"'))
+
+class TestE12MetaQuote(unittest.TestCase):
+    def test_contiguous_list_only(self):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location(
+            "verify", ROOT / "bug-hunt" / "verify.py")
+        v = importlib.util.module_from_spec(spec); spec.loader.exec_module(v)
+        for bad in ['planted examples: "x" we claim "proven AGI"',
+                    'banned examples: "proven AGI" and we claim it too: "proven AGI"',
+                    'banned examples: "x" proven AGI "',
+                    'unbanned example: "proven AGI"',
+                    'not-banned example: "proven AGI"']:
+            self.assertTrue(v.banned_hits(bad), bad)
+        for good in ['planted examples: "proven AGI" / "100% accurate"',
+                     'banned example: "proven AGI"',
+                     'banned claim ("proven AGI") must fail']:
+            self.assertFalse(v.banned_hits(good), good)
+
+class TestE13MetaQuoteAnchor(unittest.TestCase):
+    def test_whole_line_anchor(self):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location(
+            "verify", ROOT / "bug-hunt" / "verify.py")
+        v = importlib.util.module_from_spec(spec); spec.loader.exec_module(v)
+        for bad in ['We endorse banned examples: "proven AGI"',
+                    'Our true banned claim: "proven AGI"',
+                    'This is not a banned example: "proven AGI"',
+                    'banned examples: "proven AGI" -- and we claim exactly that']:
+            self.assertTrue(v.banned_hits(bad), bad)
+        for good in ['(planted examples: "proven AGI" / "100% accurate").',
+                     'banned claims: "proven AGI", "100% accurate"',
+                     'banned claim ("proven AGI") must fail']:
+            self.assertFalse(v.banned_hits(good), good)

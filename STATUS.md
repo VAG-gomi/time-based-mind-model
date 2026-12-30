@@ -138,3 +138,39 @@ M1 60/60 M2 30/30 overlap 0, tests 30 PASS gate PASS, burned.
 Independent judge M1-M5 PASS. Earned name exact: "meaning-packet
 bot, declared E9 envelope only". Next singularity: second branch
 reuses packet constitution unchanged, own card/owner ruling.
+
+## E10 bug+logic hunt (2026-12-30)
+Finder 16->14 deduped: 3 REAL + 8 EDGE + 3 THEORETICAL parked;
+controls bad 5/5 good 5/5. Fixes: authenticity permanent bound
+(unkeyed hash, constitution rule), gate coverage E4-E10 + meta-quote,
+CLI/store recursion abstain, store lock+newline, burned BOM/case,
+query fail-closed, cap ordering, bound label + UNKNOWN exit 3,
+long-input source hash, grammar/span wording. Fresh disjoint
+E3-E9 burned, freeze 666e26be..., M1 60/60 M2 30/30, tests 36,
+gate PASS, burned, re-score abstains. Judge verdict on push.
+UNKNOWN bounds: predictor UNKNOWN (E2 VOID), generalization
+outside envelope unproven (abstain is the behaviour), authenticity
+absent by design bound, name absorption inside 1-3 word/40-char
+declared names only, production/security NOT established, eye
+UNJUDGED, licence/PDF parked.
+
+## E10 FAIL / E11 (2026-12-30)
+E10 judge FAIL narrow (query KeyError, meta-quote variant, controls
+artifact missing); no REAL survived. E11 fixes only those, fresh
+disjoint E3-E10 burned, freeze 36579e36..., M1 60/60 M2 30/30,
+tests 38 gate PASS, burned. Judge verdict on push. Eye UNJUDGED.
+
+## E11 FAIL / E12 (2026-12-30)
+E11 judge FAIL narrow meta-quote. E12 contiguous-list exemption,
+fresh disjoint E3-E11 burned, M1 60/60 M2 30/30, tests 39 gate
+PASS, burned. Judge verdict on push. Eye UNJUDGED.
+
+## E12 FAIL / E13 (2026-12-30)
+E12 judge FAIL meta-quote context. E13 whole-line anchor, fresh
+disjoint E3-E12 burned, freeze 2bdd4d8a..., M1 60/60 M2 30/30,
+tests 40 gate PASS, burned. Judge verdict on push. Eye UNJUDGED.
+
+## E13 judge PASS (2026-12-30)
+Independent judge M1-M5 PASS. Earned: meaning-packet bot, declared
+E13 envelope only. Next singularity: freeze-bundle template +
+gate normalization, or second branch reuse — owner ruling.

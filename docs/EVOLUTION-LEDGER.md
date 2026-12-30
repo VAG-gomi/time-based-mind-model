@@ -214,3 +214,70 @@ Judge M1 60/60 M2 30/30 M3/M4/M5 PASS, tests 30 gate PASS.
 Earned: meaning-packet bot, declared E9 envelope only.
 Owner-eye deltas: sentence->packet->same meaning; UNKNOWN outside;
 packets cannot rewrite constitution. Next: second branch reuse.
+
+## Cycle E10 — bug+logic hunt, UNKNOWN resolve (Council all modes/seats)
+Card docs/EVOLUTION-CARD-E10-HUNT.md, baseline main d79afc7.
+Seats: Chair/Modder, AGI Way, EBI, Ledger/Safety, Tools/Unknown,
+Finder (independent), Refuter/Judge (independent), Business,
+Owner-Eye Advocate, Seed-Keeper. Modes: Language, Singularity,
+UNKNOWN-resolve, Bug-hunt, Production, Business; APK N/A.
+Controls (sandbox, simulation labelled): seeded-bad 5/5 detected,
+known-good 5/5 cleared. Finder funnel 16 claimed -> 14 deduped ->
+11 reproduced: 3 REAL + 8 EDGE + 3 THEORETICAL parked uncounted.
+REAL: R1 packet forgery (unkeyed hash, provenance self-asserted),
+R2 gate coverage/meta-quote bypass, R3 CLI RecursionError traceback.
+EDGE: store/burned newline corruption, burned BOM/case bypass,
+concurrent append chain break, query crash/match-all, validate
+cap-order DoS, missing bound label/UNKNOWN exit 0, semantic
+collapse + grammar mismatch, truncation hash collision.
+Fixes ledger wrong sections only: authenticity permanent bound in
+constitution+label (signing = new scope/key ruling), span
+non-overlap, gate OPTIONAL E4-E10 + tightened meta-quote + phrases,
+recursion abstain CLI/store, store flock+newline+OSError abstain,
+burned utf-8-sig/case/separator, query fail-closed, early caps,
+reconstruct bound label + UNKNOWN exit 3, full-source hash on
+truncation, grammar 40-char/ASCII + character-offset wording,
+README relation-tuple wording. Regression tests 36 PASS, gate PASS.
+Fresh material disjoint E3-E9 burned (overlap 0), freeze
+666e26be..., M1 60/60 M2 30/30, burned, re-score abstains.
+UNKNOWN resolved/bound: predictor UNKNOWN (E2 VOID, no new card);
+generalization outside envelope = abstain behaviour, capability
+unproven; authenticity ABSENT permanent bound; name absorption
+bounded to declared 1-3 word/40-char names, reserved words never
+absorbed (controls cleared); production/security NOT established
+(no signing, no licence, single-host store lock only); eye
+UNJUDGED cannot self-pass.
+Business: novelty/usefulness unchanged in kind; trust value up
+(honest authenticity bound), production still low. Next singularity
+prompt: second branch reuses packet constitution unchanged under
+own card, or predictor fresh-seed card, or signing design card —
+owner ruling each. Eye UNJUDGED; licence/PDF parked.
+
+## E10 judge FAIL kept / E11 narrow fix
+Judge: M1/M2/funnel/UNKNOWN PASS, fix bar FAIL on 2 EDGE
+(query missing-key KeyError; meta-quote label-before-earlier-quote),
+controls WARN (no artifact). E11: query requires subject/object/
+predicate strings; meta-quote label must govern first quote
+(plural examples label may govern list); controls artifact
+proofs/evolution-e11/CONTROLS.md. Fresh disjoint, freeze
+36579e36..., M1 60/60 M2 30/30, tests 38, gate PASS, burned.
+
+## E11 judge FAIL kept / E12 narrow fix
+Judge: all PASS except meta-quote plural exemption unbounded.
+E12: exemption only inside contiguous quoted list governed by
+word-boundary label. Fresh disjoint, M1 60/60 M2 30/30, tests 39,
+gate PASS, burned, re-score abstains.
+
+## E12 judge FAIL kept / E13 narrow fix
+Judge: meta-quote prefix/suffix survivors, enumeration wrong.
+E13 whole-line anchor, fail-closed else; anaphoric next-line
+without banned phrase = labelled phrase-gate bound. Fresh
+disjoint, freeze 2bdd4d8a..., M1 60/60 M2 30/30, tests 40.
+
+## E13 judge PASS + delivery
+Judge M1-M5 PASS (freeze-bundle E12 omission WARN/EDGE, overlap
+independently 0). Earned: meaning-packet bot, declared E13
+envelope only. Owner-eye deltas: sentence->packet->relation tuple;
+UNKNOWN outside; packets cannot rewrite constitution; hash is
+consistency not authenticity. Next: second branch / predictor /
+signing / gate normalization — owner ruling. Eye UNJUDGED.

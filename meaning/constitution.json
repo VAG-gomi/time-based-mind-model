@@ -10,10 +10,10 @@
   "perhaps": "uncertain",
   "surely": "certain"
  },
- "constitution_version": "e3-1",
+ "constitution_version": "e13-1",
  "default_certainty": "stated",
- "earned_name_exact": "meaning-packet bot, declared E9 envelope only",
- "grammar": "clause := [certainty] subject [negation] verb object [time]; clauses joined by ' and ' or '; '; subject/object 1-3 non-reserved words; max 20 clauses",
+ "earned_name_exact": "meaning-packet bot, declared E13 envelope only",
+ "grammar": "clause := [certainty] subject [negation] verb object [time]; clauses joined by ' and ' or '; '; subject/object 1-3 non-reserved words, each name <=40 chars; max 20 clauses; ASCII letters/hyphen only",
  "negations": [
   "not",
   "never",
@@ -76,9 +76,13 @@
   "burned material (scored once) refused for scoring and training",
   "constitution/schema/provenance mismatch -> abstain UNKNOWN",
   "closed schema: no extra fields anywhere",
-  "provenance span = byte offsets into normalized source, never span text",
+  "provenance span = character offsets into normalized source, never span text",
   "unknown[] = typed codes only, no free text",
-  "reconstruction from relations only, no source access"
+  "reconstruction from relations only, no source access",
+  "packet_hash is unkeyed sha256: internal consistency only, NOT authenticity/signature; a forged+rehashed schema-valid packet is indistinguishable (permanent bound, E10)",
+  "provenance span/hash are self-asserted in a packet; without a trusted source/hash they prove nothing about origin",
+  "never/no-longer collapse to negative, perhaps/surely collapse to maybe/certainly: reconstruction preserves relation tuple, not every nuance",
+  "contradictory relations are represented as stated, not resolved"
  ],
  "schema": "meaning-packet/1",
  "time_markers": [

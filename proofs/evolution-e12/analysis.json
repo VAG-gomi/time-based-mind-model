@@ -1,0 +1,27 @@
+{
+  "M1": {
+    "bar": "57/60",
+    "failures": [],
+    "n": 60,
+    "pass": 60,
+    "rate": 1.0,
+    "verdict": "PASS"
+  },
+  "M2": {
+    "bar": "27/30",
+    "failures": [],
+    "invented_relations": 0,
+    "n": 30,
+    "pass": 30,
+    "rate": 1.0,
+    "verdict": "PASS"
+  },
+  "bound": "envelope-internal unseen combinations; not general language understanding; material burned after scoring",
+  "claim": {
+    "claim_scope": "meaning-packet bot, declared E12 envelope only",
+    "reversibility": "wording correctable by ledger; burned material irreversible",
+    "review_status": "finder fixes applied pre-freeze; refuter judges after",
+    "verdict": "PASS/PASS"
+  },
+  "freeze_hash": "8d06e6f0252834c02598666d9a65d3dda37250d2d8862531770846644d7bfc0e"
+}

@@ -78,6 +78,8 @@ def main(argv=None):
         pkt = encode(a.text)
         print(json.dumps(pkt, indent=2, sort_keys=True))
         print(reconstruct(pkt))
+        from meaning import BOUND_LABEL as MEANING_BOUND
+        print(MEANING_BOUND, file=sys.stderr)
         return 0 if pkt["status"] == "represented" else 3
     try:
         seed = int(a.seed)
