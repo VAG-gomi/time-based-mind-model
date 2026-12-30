@@ -67,9 +67,18 @@ def main(argv=None):
     r = sub.add_parser("run", help="train+evaluate one arm on one seed")
     r.add_argument("--arm", required=True, help="plain | memory | wrapped")
     r.add_argument("--seed", required=True, help="integer seed (fresh seed = smoke only)")
+    m = sub.add_parser("meaning", help="encode sentence to meaning packet (E3)")
+    m.add_argument("text")
     r.add_argument("--episodes", default="2000",
                    help=f"training episodes 1..{MAX_EPISODES} (default 2000, frozen protocol)")
     a = ap.parse_args(argv)
+    if a.cmd == "meaning":
+        sys.path.insert(0, ROOT)
+        from meaning.core import encode, reconstruct
+        pkt = encode(a.text)
+        print(json.dumps(pkt, indent=2, sort_keys=True))
+        print(reconstruct(pkt))
+        return 0 if pkt["status"] == "represented" else 3
     try:
         seed = int(a.seed)
     except ValueError:

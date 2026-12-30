@@ -28,7 +28,9 @@ OPTIONAL = ["docs/EVOLUTION-CARD-E1.md", "docs/EVOLUTION-CARD-E2.md",
             "evolution_e2/analyze_e2.py", "proofs/evolution-e2/analysis.txt",
             "docs/WEAK-SECTIONS-STRENGTHENED.md", "paper/SCIENTIFIC-DOCUMENT.md",
             "paper/REPRODUCE.md", "proofs/BIBLE-v0.md",
-            "bug-hunt/REPORT-2026-12-29.md", "bot/__init__.py", "bot/run.py"]
+            "bug-hunt/REPORT-2026-12-29.md", "bot/__init__.py", "bot/run.py",
+            "docs/EVOLUTION-CARD-E3.md", "meaning/__init__.py",
+            "meaning/core.py", "meaning/score_e3.py"]
 # Proof cards are frozen records; checked too when present.
 OPTIONAL += [str(q.relative_to(ROOT)) for q in sorted(ROOT.glob("docs/PROOF-CARD*.md"))]
 
@@ -42,6 +44,8 @@ BANNED = [_p(x) for x in [
     "humanoid achieved", "language model achieved", "conscious",
     "sentient", "sentience achieved", "superintelligence",
     "proven template", "proven organ", "production-ready",
+    "understands language", "proven meaning", "meaning achieved",
+    "general understanding achieved", "understands meaning",
     "humanoid-ready", "proven general intelligence",
 ]]
 # Bound (labelled): phrase-list gate. Novel wording outside the list

@@ -88,3 +88,53 @@ bypass. Predictor value UNKNOWN, name not earned, seeds burned,
 missing 36 not scored, bot rests, no new evolution. Full record:
 proofs/evolution-e2/analysis.txt and docs/EVOLUTION-LEDGER.md.
 Eye UNJUDGED; licence/PDF parked.
+
+## Evolution E3 (2026-12-30): meaning-packet bot, declared envelope only
+
+Council all modes (finder != judge): card bars first, finder funnel
+29 -> 22 (13 REAL + 6 EDGE + 3 THEORETICAL parked), fixes applied
+pre-freeze (gold scoring, closed schema, no raw/span text, exact
+57/60 + 27/30 bars, grammar in constitution, freeze bundle,
+normalized burned registry, store/retrieve/query/reconstruct,
+bot CLI integration). Fresh material from freeze hash
+968b03ae..., scored once, 90 hashes burned, re-score abstains.
+M1 60/60 PASS, M2 30/30 PASS zero invented, tests 24 PASS, gate
+PASS. E3 name NOT earned (Refuter M4 FAIL, see E4 below). NOT established: general language understanding, predictor
+value (E2 VOID stands), generalization, production. Eye UNJUDGED;
+licence/PDF parked. Next singularity prompt: second branch reuses
+same packet constitution unchanged (ear/eye/animation packet), own
+card + fresh material + owner ruling; or predictor fresh-seed card
+with E2 validator fix. No re-score of burned material ever.
+
+## Evolution E4 (2026-12-30): M4 fix cycle, fresh material
+Fix only validate_packet/span wrong section; same bars; freeze
+a2511a7a...; fresh 60+30 disjoint from E3 burned (overlap 0),
+scored once, burned, re-score abstains; M1 60/60, M2 30/30,
+tests 26 PASS, gate PASS. Earned name exact if judge passes:
+"meaning-packet bot, declared E4 envelope only". Bound as E3.
+Eye UNJUDGED; licence/PDF parked; predictor UNKNOWN.
+
+## E4 FAIL / E5 VOID / E6 (2026-12-30)
+E4 Refuter M4 FAIL kept. E5 VOID by Chair: 2/90 burned overlap,
+scores discarded. E6 scorer rejects prior-burned in generation,
+freeze 6379ba9d..., fresh disjoint (overlap 0), M1 60/60 M2 30/30,
+tests 27 PASS gate PASS, burned, re-score abstains.
+
+## E6 FAIL / E7 (2026-12-30)
+E6 judge M4 FAIL kept. E7 fixes type guards/store-row/caps/lowercase,
+freeze 9878526b..., fresh disjoint overlap 0, M1 60/60 M2 30/30,
+tests 28 PASS gate PASS, burned.
+
+## E7 FAIL / E8 (2026-12-30)
+E7 judge M4 FAIL kept. E8 fixes joint cap/unknown cap/dup-key/
+append-chain/type-guard/surrogate, freeze 5d145bd5..., M1 60/60
+M2 30/30 overlap 0, tests 29 PASS gate PASS, burned.
+
+## E8 FAIL / E9 (2026-12-30)
+E8 judge M4 FAIL kept (surrogate). E9 fix, freeze 3542ba27...,
+M1 60/60 M2 30/30 overlap 0, tests 30 PASS gate PASS, burned.
+
+## E9 judge PASS (2026-12-30)
+Independent judge M1-M5 PASS. Earned name exact: "meaning-packet
+bot, declared E9 envelope only". Next singularity: second branch
+reuses packet constitution unchanged, own card/owner ruling.

@@ -142,3 +142,75 @@ validate-before-append — for a future owner-ruled fresh-seed
 card, or an explicit owner waiver with PASS-AMENDED labelling.
 No waiver was in the resume order. Bot rests; no new evolution;
 eye UNJUDGED; licence/PDF parked.
+
+## Cycle E3 — 2026-12-30 (Council+Runtime+Business+Singularity+UNKNOWN+Bug-hunt)
+Baseline main a0b1261 (E2 VOID, predictor UNKNOWN). Card
+docs/EVOLUTION-CARD-E3.md bars first. Seats: Chair, Finder
+(independent), Refuter/Judge (independent), Ledger/Safety, EBI,
+AGI Way, Business (independent: novelty 4, usefulness 5, proof 2
+pre-build, production 1 /10; worth one capped cycle; never sell as
+language understanding), Owner-Eye Advocate, Seed-Keeper.
+Finder funnel 29 claimed -> 22 deduped: 13 REAL + 6 EDGE + 3
+THEORETICAL parked. REAL class: self-grading round-trip, echo
+channel, coverage vacuity, envelope in plastic code, gameable
+fresh material/dilution, one-file freeze, provenance contradiction,
+hash-only controls, tautological M2, exact-hash burned registry,
+unbarred retrieval/integration, gate not covering E3, decorative
+training safeguards. Fixes ledger-style pre-freeze (wrong sections
+only, frozen proof untouched): gold scoring, closed schema, byte-
+offset provenance, typed unknown codes, exact 57/60 + 27/30 full
+denominator, stratified quotas, grammar/reserved/bars in
+constitution + obedience control, freeze bundle (card+constitution
++code+scorer+tests+gate+bot+E2 records) hash 968b03ae..., material
+derived from bundle, normalized burned hashes, store/reload/query/
+reconstruct vs gold, bot CLI organ call, shuffled-order PASS,
+role-swap FAIL gold, typed claim record.
+Result: M1 60/60 PASS, M2 30/30 PASS zero invented, 90 hashes
+burned, re-score abstains, tests 24 PASS, gate PASS.
+E3 name NOT earned: Refuter/Judge M4 FAIL (forged+rehashed nested
+echo/invented fields, semicolon span bug), M3 WARN, M1/M2/M5 PASS.
+Bound: envelope-internal unseen combinations; general
+language understanding / predictor / generalization / production
+NOT established. Eye UNJUDGED; licence/PDF parked.
+Owner-eye deltas: 1) bot turns a sentence into a meaning packet
+and back; 2) outside-envelope sentences get UNKNOWN, not a guess;
+3) packets cannot rewrite the constitution/bars.
+Next prompt (singularity): second branch (ear/eye/animation)
+reuses same packet constitution unchanged under own card, or
+predictor fresh-seed card with E2 validator fix — owner ruling.
+
+## Cycle E4 — 2026-12-30 (singularity fix cycle, same bars)
+Wrong section only: validate_packet closed nested source/provenance
+schemas, unknown-code whitelist, status/entities/time/relation_class/
+span-bound/name-shape validation, semicolon span offsets; forged-
+packet controls added. Card docs/EVOLUTION-CARD-E4.md. Freeze
+a2511a7a..., fresh material disjoint from E3 burned (overlap 0/90),
+M1 60/60 PASS, M2 30/30 PASS zero invented, burned, re-score
+abstains, tests 26 PASS, gate PASS. Judge verdict below on push.
+Bound/name-absorption/predictor/eye/licence as E3.
+
+## E4 FAIL kept / E5 VOID / E6
+E4 judge: M1/M2/M5 PASS, M3 WARN, M4 FAIL (reason + unknown-span
+free text, type crashes). E5 fixes applied but VOID: 2/90 overlap
+E3 burned (scorer checked own registry only), scores discarded.
+E6: prior-burned rejection in generation + clash abstain, freeze
+6379ba9d..., overlap 0, M1 60/60 M2 30/30, tests 27, gate PASS.
+
+## E6 FAIL kept / E7
+E6 judge M1/M2/M3/M5 PASS, M4 FAIL (type-crash, store-row echo,
+encoder/validator caps). E7 wrong-section fix, freeze 9878526b...,
+M1 60/60 M2 30/30 overlap 0, tests 28 gate PASS.
+
+## E7 FAIL kept / E8
+E7 judge M1/M2/M3/M5 PASS M4 FAIL. E8 wrong-section fix, freeze
+5d145bd5..., M1 60/60 M2 30/30 overlap 0, tests 29 gate PASS.
+
+## E8 FAIL kept / E9
+E8 judge M1/M2/M3/M5 PASS M4 FAIL narrow surrogate. E9 fix,
+freeze 3542ba27..., M1 60/60 M2 30/30 overlap 0, tests 30.
+
+## E9 judge PASS + delivery
+Judge M1 60/60 M2 30/30 M3/M4/M5 PASS, tests 30 gate PASS.
+Earned: meaning-packet bot, declared E9 envelope only.
+Owner-eye deltas: sentence->packet->same meaning; UNKNOWN outside;
+packets cannot rewrite constitution. Next: second branch reuse.

@@ -126,3 +126,57 @@ the paired bars were never tested on 48 records. Card:
 [proofs/evolution-e2/analysis.txt](proofs/evolution-e2/analysis.txt);
 ledger: [docs/EVOLUTION-LEDGER.md](docs/EVOLUTION-LEDGER.md).
 Bot rests; no new evolution; eye UNJUDGED; licence + PDF parked.
+
+## Evolution E3+E4 (2026-12-30): meaning packets; E3 FAIL kept, E4 fix cycle
+
+Plain meaning: the bot now stores meaning as a checkable packet —
+who did what to whom, polarity, certainty, time, provenance —
+retrieves it, and reconstructs the same meaning from the relations
+alone. Outside its declared sentence envelope it abstains UNKNOWN
+instead of guessing. Card:
+[docs/EVOLUTION-CARD-E3.md](docs/EVOLUTION-CARD-E3.md); analysis:
+[proofs/evolution-e3/analysis.json](proofs/evolution-e3/analysis.json).
+
+```bash
+python3 -m bot meaning "maybe shariya not gives muse today"
+python3 -m meaning encode "muse remembers shariya today"
+python3 -m unittest discover -s tests -v   # controls must fail
+python3 bug-hunt/verify.py                 # gate checker
+```
+
+E3 fresh material (freeze hash, scored once, 90 hashes burned):
+M1 60/60, M2 30/30 — but Refuter/Judge FAILed M4 (forged packets
+could smuggle nested raw text/invented fields), so **E3 FAIL KEPT,
+name not earned**. E4 fixes only that section under
+[docs/EVOLUTION-CARD-E4.md](docs/EVOLUTION-CARD-E4.md), fresh
+material disjoint from E3 burned, scored once: M1 60/60, M2 30/30.
+Bound: envelope-internal unseen
+combinations prove disciplined representation, not general
+language understanding; predictor value still UNKNOWN (E2 VOID
+stands), generalization unproven, licence + PDF parked, eye
+UNJUDGED.
+
+E4 FAIL kept (Refuter M4: free-text reason/unknown-span), E5 VOID
+(2/90 overlap with E3 burned, scores discarded), E6 fix cycle
+[docs/EVOLUTION-CARD-E6.md](docs/EVOLUTION-CARD-E6.md): fresh
+material disjoint from all prior burned, M1 60/60, M2 30/30.
+Earned name exact if judge passes: **meaning-packet bot, declared
+E6 envelope only**.
+
+E6 FAIL kept (judge M4 type-crash/store-row echo/cap disagreement),
+E7 fix cycle [docs/EVOLUTION-CARD-E7.md](docs/EVOLUTION-CARD-E7.md):
+M1 60/60 M2 30/30 fresh disjoint. Earned name exact if judge
+passes: **meaning-packet bot, declared E7 envelope only**.
+
+E7 FAIL kept (judge M4 joint caps/unknown echo/store dup-key/type
+crash), E8 fix cycle [docs/EVOLUTION-CARD-E8.md](docs/EVOLUTION-CARD-E8.md):
+M1 60/60 M2 30/30 fresh disjoint. Earned name exact if judge
+passes: **meaning-packet bot, declared E8 envelope only**.
+
+E8 FAIL kept (judge M4 surrogate crash), E9 fix cycle
+[docs/EVOLUTION-CARD-E9.md](docs/EVOLUTION-CARD-E9.md): M1 60/60
+M2 30/30 fresh disjoint. Earned name exact if judge passes:
+**meaning-packet bot, declared E9 envelope only**.
+
+E9 judge PASS M1-M5: earned name **meaning-packet bot, declared
+E9 envelope only**. Delivery push publishes; it does not widen name.
