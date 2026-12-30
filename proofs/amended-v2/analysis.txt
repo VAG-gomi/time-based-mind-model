@@ -1,0 +1,14 @@
+versions python 3.12.3 numpy 1.26.4 scipy 1.11.4
+frozen verified card e6aadd5fcac0e07015968ab4ecdff445cabb2df30b2808b8e9bc9ebca65b72e3 seeds derived exact code hashes exact
+records 120 errors 0 expected 120 problems []
+B3 exact-120 zero-errors endpoint/protocol recomputed PASS
+plain 1/40 [0.001, 0.132]
+memory 7/40 [0.073, 0.328]
+wrapped 22/40 [0.385, 0.707]
+B1 wrapped-plain diff +0.525 conditional-on-discordants interval [+0.323,+0.574] McNemar p 5.722e-06 discord 22/1 bar PASS
+B2 wrapped-memory diff +0.375 conditional-on-discordants interval [+0.143,+0.493] McNemar p 0.00149 discord 18/3 bar PASS
+B4 sign-flip control wrapped-plain obs diff +0.525 perm-mean +0.000 (exact) exact one-sided p 2.861e-06 two-sided p 5.722e-06 bar(<=0.025 both) PASS
+B4 sign-flip control wrapped-memory obs diff +0.375 perm-mean +0.000 (exact) exact one-sided p 0.0007448 two-sided p 0.00149 bar(<=0.025 both) PASS
+median return wrapped-plain +0.037 bootstrap CI [+0.017,+0.060] (report only, not a bar)
+median return wrapped-memory +0.029 bootstrap CI [+0.015,+0.049] (report only, not a bar)
+OVERALL B1=PASS B2=PASS B3=PASS B4=PASS -> PASS

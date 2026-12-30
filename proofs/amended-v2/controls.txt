@@ -1,0 +1,16 @@
+control known-null balanced 10+/10-/20x0: diff +0.000 signflip1s p 0.5881 B4 FAIL expected FAIL OK
+control known-effect strong 26+/0-/14x0: diff +0.650 signflip1s p 1.49e-08 B4 PASS expected PASS OK
+control known-reversed 0+/26-/14x0: diff -0.650 signflip1s p 1 B4 FAIL expected FAIL OK
+control all-zero 40x0: diff +0.000 signflip1s p 1 B4 FAIL expected FAIL OK
+control weak 12+/8-/20x0: diff +0.100 signflip1s p 0.2517 B4 FAIL expected FAIL OK
+control boundary-pass 15+/5-/20x0: diff +0.250 signflip1s p 0.02069 B4 PASS expected PASS OK
+control boundary-fail 14+/6-/20x0: diff +0.200 signflip1s p 0.05766 B4 FAIL expected FAIL OK
+control old-shuffled-sham synthetic: real diff +0.650 sham diff +0.650 identical=True (known-bad detected)
+control end-to-end synthetic 120: B1 lo +0.419 B2 lo +0.299 B3 problems [] B4 True/True OK
+control duplicate: detected OK
+control missing: detected OK
+control extra: detected OK
+control error-record: detected OK
+control planted-clean_fast: detected OK
+control wrong-hyperparams: detected OK
+CONTROLS ALL OK

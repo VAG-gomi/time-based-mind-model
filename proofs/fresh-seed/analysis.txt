@@ -1,0 +1,14 @@
+records 120 errors 0 expected 120
+B3 integrity exact-120 pair set PASS; errors bar PASS
+plain 2/40 [0.006, 0.169]
+memory 5/40 [0.042, 0.268]
+wrapped 28/40 [0.535, 0.834]
+wrapped-plain diff +0.650 conditional interval [+0.478,+0.650] McNemar p 2.98e-08 discord 26/0 bar PASS
+wrapped-memory diff +0.575 conditional interval [+0.313,+0.719] McNemar p 3.395e-05 discord 27/4 bar PASS
+B4 SHAM shuffled-seed wrapped-plain diff +0.650 conditional interval [+0.478,+0.650] (diff identical to real by construction: marginal multisets unchanged)
+B4 SHAM shuffled-seed wrapped-memory diff +0.575 conditional interval [+0.313,+0.719] (diff identical to real by construction: marginal multisets unchanged)
+POST-HOC sign-flip permutation wrapped-plain obs diff +0.650 one-sided p 5e-05 reps 20000 (diagnostic, not B4)
+POST-HOC sign-flip permutation wrapped-memory obs diff +0.575 one-sided p 5e-05 reps 20000 (diagnostic, not B4)
+median return wrapped-plain +2.702 bootstrap CI [+0.059,+2.760]
+median return wrapped-memory +0.045 bootstrap CI [+0.031,+0.054]
+B3 errors bar (repeat) PASS
