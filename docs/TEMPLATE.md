@@ -13,9 +13,9 @@ never by inventing a new shape each time.
 3. **Predictor** — foresees latent future. JEPA organ; was MISSING
    in time-based mind model (weak section 1).
 4. **Memory** — time-structured store. What happened, in order.
-   (agent_mem.py; memory arm 7/40.)
+   (agent_mem.py; memory arm 7/40 amended-v2, 7/40 burned replication.)
 5. **Wrapper / Executive** — purpose, safety, choice among futures.
-   (agent_wrapped.py; wrapped arm 26/40 — the proven organ.)
+   (agent_wrapped.py; wrapped arm 22/40 amended-v2 PASS as written, 26/40 burned replication — schedule-aware choice is the supported organ; latent predictor value UNKNOWN.)
 6. **Action** — effect on world, bounded, reversible where possible.
 7. **Verification gate** — proof judges. Confidence with basis,
    UNKNOWN honest, abstain over confident-wrong, reconstruction
@@ -29,5 +29,5 @@ never by inventing a new shape each time.
   never re-scored.
 - First instance: time-based mind agent must reproduce wrapped
   advantage on FRESH seeds before template carries other AIs.
-- Language model last, on proven template + Bible from proofs.
+- Language model last, only if template earns it branch by branch + Bible from proofs. Amended-v2 PASS earns only: template may carry a second AI kind under its own card.
 - Status labels travel: DRAFT until owner ruling; eye UNJUDGED.

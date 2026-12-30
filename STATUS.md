@@ -63,3 +63,14 @@ grant is stated.
 
 PDF upload or licence choice (parked), second AI kind under
 its own card, or capped eye demo. Nothing here authorizes new scoring on spent seeds.
+
+## Evolution E1 (2026-12-30)
+
+Council+Runtime+Business+Singularity cycle E1: stranger-run REAL
+defect fixed by new `bot/` shell (relative substrate resolution,
+plain validation, "run, not proof" label); gate checker strengthened
+(README/STATUS now checked, planted-claim control must fail); tests
+in `tests/`. Frozen proof byte-identical, no seed re-scored.
+Next singularity prompt: predictor/wrapper separation ablation card
+(Business seat) — own card, refuter before scoring, fresh seeds.
+Eye UNJUDGED; licence/PDF still parked owner ruling.

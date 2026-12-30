@@ -30,3 +30,18 @@ Old designs: ~/workspace/time-mind-model @ 0cf58a2 (world.py, nn/agent_*.py).
    outputs opened); merge results-a+b -> results.jsonl sha256
    8bdd6ff0...a297; analysis: python3 agent/analyze_amended.py
    (recomputes card hash, seed derivation, code hashes, endpoint).
+
+## Evolution E1 stranger notes (2026-12-30, finder-verified bounds)
+- Kaggle stage dirs (`kaggle-fresh-seed/`, `kaggle-amended-v2-a/b`)
+  and private kernels are NOT in this repo: scoring provenance is
+  the shipped records/hashes in `proofs/`, not a stranger re-run of
+  scoring. Re-running scored seeds reproduces records, never proof.
+- Jerusalem 0.52.0 is not vendored: install `jerusalem-language@0.52.0`
+  (npm) and point step 1 at its `src/cli.mjs`. Design execution only.
+- Frozen analyzers exit 0 even on FAIL KEPT (record semantics):
+  read the printed verdict, not the exit code. `agent/run_fresh_proof.py`
+  resumes into `proofs/fresh-seed/results.jsonl` — do not run it in a
+  tree whose frozen record you must preserve; copy first.
+- Any-path run (new): `python3 -m bot run --arm wrapped --seed 777001
+  --episodes 10` (smoke, run not proof); tests:
+  `python3 -m unittest discover -s tests -v`.

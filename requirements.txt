@@ -1,0 +1,4 @@
+# Scored record: python 3.13.18, numpy 2.1.3 (proofs/amended-v2/versions-a.json)
+# Recompute also PASSed on python 3.12.3 / numpy 1.26.4 / scipy 1.11.4 (finder, 2026-12-30)
+numpy>=1.26
+scipy>=1.11

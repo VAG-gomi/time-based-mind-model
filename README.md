@@ -57,6 +57,8 @@ docs/             template, inventory, proof cards + refuter attacks
 proofs/           Bible, fresh-seed + amended-v2 records/hashes/seeds (spent)
 paper/            scientific document + reproduction instructions
 bug-hunt/         gate checker + bug-hunt funnel report
+bot/              evolution E1 runnable shell (python3 -m bot run ...)
+tests/            evolution controls (unittest, controls must fail)
 ```
 
 ## Reproduce
@@ -89,3 +91,20 @@ nor this frozen tree carries a LICENSE; no licence has been
 chosen by the owner yet.
 Until one is added, default copyright applies — read and
 reproduce for verification, no reuse grant is stated.
+
+## Evolution E1 (2026-12-30, Council all modes)
+
+Plain meaning: the frozen bot now runs from any clone path and is
+harder to over-claim; no capability changed. Card:
+[docs/EVOLUTION-CARD-E1.md](docs/EVOLUTION-CARD-E1.md). Ledger:
+[docs/EVOLUTION-LEDGER.md](docs/EVOLUTION-LEDGER.md).
+
+```bash
+python3 -m bot run --arm wrapped --seed 777001 --episodes 10   # smoke: run, not proof
+python3 -m unittest discover -s tests -v                      # controls must fail
+python3 bug-hunt/verify.py                                    # gate checker
+```
+
+Frozen/hash-pinned proof files are byte-identical; scored seeds stay
+spent. Predictor/symbol value UNKNOWN, generalization unproven,
+licence + PDF parked, eye UNJUDGED.
