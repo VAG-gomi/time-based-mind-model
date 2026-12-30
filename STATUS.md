@@ -74,3 +74,17 @@ in `tests/`. Frozen proof byte-identical, no seed re-scored.
 Next singularity prompt: predictor/wrapper separation ablation card
 (Business seat) — own card, refuter before scoring, fresh seeds.
 Eye UNJUDGED; licence/PDF still parked owner ruling.
+
+## Evolution E2 resume (2026-12-30): VOID/ABSTAIN, predictor UNKNOWN
+
+Resume from paused main fbdca07 (12/48 records, same freeze
+bundle, bars unmoved, never re-score the 12) abstained before
+scoring: the frozen analyzer rejects three genuine timeout
+records (mean_return -2.0000000000000013, exact -2.0) under a
+proven-false range floor. Independent finder + refuter/judge:
+fixing it inside this run breaks the card's identical-hash /
+void clause, so no self-granted amendment and no validation
+bypass. Predictor value UNKNOWN, name not earned, seeds burned,
+missing 36 not scored, bot rests, no new evolution. Full record:
+proofs/evolution-e2/analysis.txt and docs/EVOLUTION-LEDGER.md.
+Eye UNJUDGED; licence/PDF parked.

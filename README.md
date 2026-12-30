@@ -108,3 +108,21 @@ python3 bug-hunt/verify.py                                    # gate checker
 Frozen/hash-pinned proof files are byte-identical; scored seeds stay
 spent. Predictor/symbol value UNKNOWN, generalization unproven,
 licence + PDF parked, eye UNJUDGED.
+
+## Evolution E2 (2026-12-30): VOID/ABSTAIN — predictor UNKNOWN
+
+Plain meaning: the predictor/wrapper separation test could not
+finish honestly. Resuming the paused 12/48 records under the same
+freeze bundle, the frozen analyzer rejected three genuine timeout
+records because its return range floor was proven false
+(-2.0000000000000013 vs exact -2.0; crush penalties also go below
+-2 legitimately). The card voids the run if E2 code is edited
+after seeds were derived, so the fix was recorded, not applied
+mid-run, and the missing 36 records were not scored by bypass.
+Verdict: **VOID/ABSTAIN — predictor value UNKNOWN, name not
+earned, seeds burned, bars unmoved.** Not a predictor failure:
+the paired bars were never tested on 48 records. Card:
+[docs/EVOLUTION-CARD-E2.md](docs/EVOLUTION-CARD-E2.md); analysis:
+[proofs/evolution-e2/analysis.txt](proofs/evolution-e2/analysis.txt);
+ledger: [docs/EVOLUTION-LEDGER.md](docs/EVOLUTION-LEDGER.md).
+Bot rests; no new evolution; eye UNJUDGED; licence + PDF parked.

@@ -100,3 +100,45 @@ sha256 bff38caf...; seeds.json sha256 f19e69cd...). No verdict, no
 name earned, predictor UNKNOWN, eye UNJUDGED. Resume only on owner
 word, same freeze bundle, missing pairs only, never re-score the
 12, bars unmoved. Evolution argument paused with it.
+
+## Cycle E2 — resume attempted 2026-12-30: VOID/ABSTAIN, predictor UNKNOWN
+
+Owner order: resume exactly paused main fbdca07, 12/48 records,
+missing 36 records only, same freeze bundle, bars unmoved, never
+re-score the 12, seeds burned, finish scoring, analyzer verdict
+finder != judge with controls, implement only proven fixes, push
+and verify visitor, then rest the bot, no new evolution.
+
+OBSERVED: remote main fbdca07 verified; constitution 50 files
+verified; controls PASS; structural PASS; gate PASS; tests 14 PASS;
+results sha256 bff38caf... unchanged. Runner abstained before
+scoring any new record: existing wrapper_only seed 246259
+greedy.mean_return=-2.0000000000000013 outside frozen analyzer
+range [-2.0, 1.0]. Same value on seeds 278228, 287563.
+
+Finder (independent): REAL validator defect. Those records are
+pure 200-tick timeouts, exact return -2.0, float accumulation
+-2.0000000000000013; frozen floor -2.0 is also false in general
+because crush penalties legitimately take mean return far below
+-2 (prior frozen proofs about -11.45 / -6.21). Funnel 3 REAL +
+6 EDGE + 2 THEORETICAL parked. Refuter/Judge (independent):
+wrong-section repair in substance, barred in procedure — card
+allows resume only under identical card+code hashes and voids the
+run on any E2-code edit after seed derivation; editing the
+analyzer breaks freeze bundle + provenance hash for the 12;
+partial counts already seen (predictor 5/6, wrapper-only 0/6,
+descriptive only) make a self-granted amendment rescue precedent;
+bypassing validation to score 36 into a predetermined B1 failure
+also rejected.
+
+Verdict: VOID/ABSTAIN (validator defect) — predictor UNKNOWN,
+name not earned, not a predictor FAIL (B2/B3 never tested on 48),
+seeds burned, bars unmoved, 12/48 preserved, missing 36 not
+scored because no in-card path exists. Proven fix recorded in
+proofs/evolution-e2/analysis.txt, not applied to the frozen
+constitution: joint derived bound (e.g. mean_return >=
+-2 - crush_rate - 1e-9), timeout/crush/planted controls,
+validate-before-append — for a future owner-ruled fresh-seed
+card, or an explicit owner waiver with PASS-AMENDED labelling.
+No waiver was in the resume order. Bot rests; no new evolution;
+eye UNJUDGED; licence/PDF parked.

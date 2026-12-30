@@ -1,0 +1,65 @@
+E2 predictor/wrapper separation ablation — resume analysis (trace)
+card sha256 55e2b7d0c267d02bbc8fe4e016bddb8e965752b5b05aa5b141017c601a3cab88
+code sha256 d31193cb62e64183c12c6c5119edf6adf75198a6b44c5314cde89a45d4226b99
+freeze bundle proofs/evolution-e2/FREEZE.json sha256 e0a1d767ee8e94f74ec448a418ab9b193418c3108ac6544a0bf2f10e3681c87c (50 files, unchanged)
+seeds sha256 f19e69cd9a023a0bbe08e613d42c78e300ba80ab5907f2508ce0b7a27904f6de (24 seeds, burned)
+results sha256 bff38caf785f2ebdcca6bf30cccb87c13e4cf7af0cc0f5401aaaabb4d2491f69 records 12 expected 48
+paused main fbdca07e4a50551e8ecf0d833e99146d11326826 verified on GitHub before resume
+
+Resume attempt 2026-12-30 (owner order: missing 36 records only, same
+freeze bundle, bars unmoved, never re-score the 12): constitution
+verified 50 files; analyzer controls PASS (null/reversed/weak/
+boundary/B2-pass-B3-fail must FAIL, strong/boundary-pass must PASS,
+duplicate/missing/extra/planted detected); structural check PASS;
+gate checker PASS; tests 14 PASS. Runner then abstained before
+scoring any new record:
+  UNKNOWN/abstain: existing record invalid ('wrapper_only', 246259):
+  greedy.mean_return=-2.0000000000000013 outside [-2.0, 1.0]
+
+Finder (independent) verdict: REAL validator defect, not a bad
+record. The three wrapper_only records seeds 246259, 278228, 287563
+are pure 200-tick timeouts (success 0, crush_rate 0, mean_ticks
+None): exact return 200 x -0.01 = -2.0, frozen float accumulation
+gives -2.0000000000000013. The frozen lower bound -2.0 is also
+false in general: crush penalties (-1.0 each) legitimately produce
+mean returns far below -2 (prior frozen proofs reach about -11.45
+and -6.21; exact world minimum mean about -11.5). Controls never
+tested a timeout or crush-timeout boundary. Other 9 records validate
+clean; hyperparams, provenance, clean_fast recomputation all match
+on the 12. Funnel: 3 REAL (false bound; runner appends without
+validate-before-append; clean_fast exact-0.75 float boundary),
+6 EDGE, 2 THEORETICAL parked uncounted.
+
+Refuter/Judge (independent, finder != judge) verdict: substantively
+a wrong-section repair (B2/B3/clean_fast thresholds untouched), but
+procedurally barred inside this run. Card: resume only under
+identical card+code hashes; any card or E2-code edit after seeds
+derived voids the run, seeds still burned. Editing the analyzer
+changes the freeze bundle and the provenance code hash, so the 12
+records would no longer match; stamping new records with the old
+hash would be false provenance. Partial counts were already seen
+(wrapper_predictor 5/6 clean_fast, wrapper_only 0/6, descriptive
+only, not proof), so a self-granted amendment would be rescue
+tuning in precedent even though the defect proof is sound. Scoring
+the missing 36 by bypassing resume validation was also rejected:
+predetermined B1 failure, un-frozen execution path, misleading
+FAIL label for a predictor never tested on 48.
+
+Proven fix, recorded not applied to the frozen constitution:
+derive the mean_return bound jointly (for example
+mean_return >= -2 - crush_rate - 1e-9, or a world-derived floor
+near -11.5 with epsilon), add timeout / crush-timeout / planted
+boundary controls, validate before append. Applying it needs a
+new owner-ruled card with fresh seeds, or an explicit owner waiver
+of the void clause for this named defect with PASS-AMENDED
+labelling. No such waiver was in the resume order; the order said
+same freeze bundle, bars unmoved.
+
+OVERALL VOID/ABSTAIN (validator defect) — predictor value UNKNOWN,
+schedule predictor name NOT earned, seeds burned, bars unmoved,
+12/48 records preserved byte-identical, missing 36 not scored
+because no in-card resume path exists. This is not a predictor
+FAIL: B2/B3 were never tested on 48 records.
+Bot rests after this record; no new evolution started.
+eye UNJUDGED; no AGI/humanoid/language-model/latent-predictor/
+generalization/production claim. Licence + PDF parked (owner).
