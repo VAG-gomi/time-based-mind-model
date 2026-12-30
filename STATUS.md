@@ -1,5 +1,42 @@
 # STATUS — COMPLETE BOT experiment, frozen 2026-12-29
 
+## FROZEN — strong prototype version (owner ruling 2026-12-30)
+
+- Exact frozen version: **meaning-packet bot, declared E13
+  envelope only**, code/proof commit
+  `d422b8f9f9a5d6938e611616fd28769ff17ff95f` (`d422b8f`),
+  main at freeze time, 161 files in tree.
+- Freeze ref: branch `freeze/meaning-packet-e13-2026-12-30`
+  points at that exact commit; history unrewritten. Connector
+  has no create-tag tool, so branch + `FREEZE-E13.md` is the
+  freeze record; a tag may be added later at the same commit.
+- Earned inside E13 envelope only: judge PASS M1-M5, fresh
+  disjoint M1 60/60, M2 30/30 burned, tests 40, gate PASS.
+  E2 VOID and E10-E12 FAILs kept, bars unmoved.
+- UNKNOWN / not established: predictor value, generalization
+  outside envelope (abstains UNKNOWN), packet authenticity
+  (unkeyed hash = consistency, not signature),
+  production/security, owner eye UNJUDGED, licence/PDF parked.
+- Freeze-documentation commit after `d422b8f` changes
+  README/STATUS/FREEZE-E13 only; no code/proof/burned change.
+
+### Next goals still open (none started, owner ruling each)
+
+1. Predictor fresh card (E2 validator fix, refuter first,
+   fresh seeds/material; predictor UNKNOWN until then).
+2. Generalization outside the declared E13 envelope, own
+   card + fresh material.
+3. Packet signing/authenticity (today hash = consistency
+   only, forged+rehashed packet is indistinguishable).
+4. Production/security hardening and review; not established.
+5. Licence choice + paper PDF upload; parked for later.
+6. Owner eye: capped demo/judgment; eye UNJUDGED.
+7. Jerusalem + JS/TS rewrite later (Easy 3D Studio stack),
+   own card/checks; earns nothing by itself.
+8. Second branch ear/eye/animation reusing the packet
+   constitution unchanged, own card + fresh material +
+   owner ruling; does not widen the E13 name.
+
 Owner ruling 2026-12-30: call it a **bot**; the whole
 experiment is a complete bot — a narrow simulated bot
 prototype, complete inside its proven bounds. It is not an

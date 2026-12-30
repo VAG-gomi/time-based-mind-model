@@ -1,5 +1,66 @@
 # Time-Based Mind Model — a complete bot experiment
 
+## FROZEN — strong prototype version (owner ruling 2026-12-30)
+
+Plain meaning: this version is now frozen as the strong
+prototype. Work stops here until the owner rules a next goal
+below. Freezing does not widen any claim.
+
+- **Exact frozen version:** meaning-packet bot, declared E13
+  envelope only.
+- **Exact frozen code/proof commit:**
+  `d422b8f9f9a5d6938e611616fd28769ff17ff95f` (`d422b8f`,
+  2026-12-30), main at freeze time, 161 files in tree.
+- **Freeze ref:** branch
+  `freeze/meaning-packet-e13-2026-12-30` points at that exact
+  commit. No history was rewritten. The GitHub connector has
+  no create-tag tool, so this branch plus
+  [FREEZE-E13.md](FREEZE-E13.md) is the freeze record; a tag
+  can be added later at the same commit without changing it.
+- **Earned, inside the declared E13 envelope only:** E13 judge
+  PASS M1-M5, fresh disjoint material M1 60/60 and M2 30/30
+  (burned, never re-scored as new proof), tests 40, gate PASS.
+  Earlier FAIL/VOID records (including E2 predictor VOID and
+  E10-E12 FAILs) stay kept below, bars unmoved.
+- **Not established / UNKNOWN:** predictor value UNKNOWN,
+  generalization outside the declared envelope unproven (the
+  bot abstains UNKNOWN there), packet authenticity absent
+  (the packet hash is unkeyed consistency, not a signature),
+  production/security not established, owner eye UNJUDGED,
+  licence and paper PDF parked. It is not an autonomous
+  humanoid, not general AI / AGI, and not a language model.
+- The freeze-documentation commit after `d422b8f` changes
+  README/STATUS/FREEZE-E13 only — no code, proof, card, or
+  burned material changes.
+
+## Next goals still open (none started, owner ruling each)
+
+1. **Predictor fresh card** — a new card with the E2 validator
+   fix, refuter attack before scoring, fresh seeds/material;
+   predictor value is UNKNOWN until then (E2 VOID stands).
+2. **Generalization outside the envelope** — widen beyond the
+   declared E13 sentence envelope only under its own card and
+   fresh material; abstaining UNKNOWN is the current behaviour.
+3. **Packet signing / authenticity** — add real signing so a
+   forged-and-rehashed packet can be told from a genuine one;
+   today the hash proves consistency only, not who made it.
+4. **Production / security** — hardening, threat model, and
+   security review before any production use; not established.
+5. **Licence / PDF** — owner chooses a licence and the paper
+   PDF (`paper/SCIENTIFIC-DOCUMENT.pdf`) is uploaded; both
+   parked for later, Markdown paper is the published copy.
+6. **Owner eye** — capped owner-eye demo/judgment; eye is
+   UNJUDGED, machine PASS is not owner PASS.
+7. **Jerusalem + JS/TS rewrite, later** — later, not now:
+   rewrite in the JavaScript/TypeScript stack used for the
+   current Easy 3D Studio, keeping the Jerusalem organs and
+   the frozen proofs/bounds; a rewrite earns nothing by
+   itself and needs its own card and fresh checks.
+8. **Second branch: ear / eye / animation** — reuse the same
+   packet constitution unchanged for an ear/eye/animation
+   packet branch, under its own card, fresh material, and
+   owner ruling; it does not widen the E13 name.
+
 Plain meaning: this is a **bot** — a narrow simulated bot
 prototype, complete inside its proven bounds. A small bot
 (simulated agent) in a timed-door world. Three arms —
